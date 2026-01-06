@@ -24,11 +24,4 @@ This project is ideal for beginners who want hands-on experience with **APIs, HT
 - **Requests Library**
 - **OpenWeatherMap API**
 
----
 
-## 📦 Installation & Setup
-
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/rehan9623/Weather-Fetcher.git
-cd Weather-Fetcher
